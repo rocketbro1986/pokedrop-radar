@@ -1,1 +1,76 @@
-{"updated":null,"items":[],"pending":[],"sources":[]}
+{
+  "updated": "2026-12-04T21:34:58.641473+00:00",
+  "items": [],
+  "pending": [
+    {
+      "id": "Best Buy:JJG2TL3Y7Y",
+      "store": "Best Buy",
+      "url": "https://www.bestbuy.com/product/pokemon-trading-card-game-30th-celebration-tin-1-tin-per-order-styles-may-vary/JJG2TL3Y7Y",
+      "source": "https://pokeinsider.com/pokemon-restock-tracker/",
+      "first_seen": "2026-12-04T21:34:43.474324+00:00"
+    },
+    {
+      "id": "Costco:2007501",
+      "store": "Costco",
+      "url": "https://www.costco.com/.product.2007501.html",
+      "source": "https://restockd.app/pokemon-news",
+      "first_seen": "2026-12-04T21:34:43.528589+00:00"
+    },
+    {
+      "id": "Costco:4201063569",
+      "store": "Costco",
+      "url": "https://www.costco.com/p/-/4201063569",
+      "source": "https://restockd.app/pokemon-news",
+      "first_seen": "2026-12-04T21:34:43.528616+00:00"
+    },
+    {
+      "id": "Costco:2007497",
+      "store": "Costco",
+      "url": "https://www.costco.com/.product.2007497.html",
+      "source": "https://restockd.app/pokemon-news",
+      "first_seen": "2026-12-04T21:34:43.528723+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.reddit.com/r/PKMNTCGDeals/new.json?limit=50",
+      "ok": false,
+      "error": "HTTP Error 403: Blocked"
+    },
+    {
+      "url": "https://www.reddit.com/r/PKMNTCGDeals/comments.json?limit=100",
+      "ok": false,
+      "error": "HTTP Error 403: Blocked"
+    },
+    {
+      "url": "https://www.reddit.com/r/PokemonTCGDeals/new.json?limit=50",
+      "ok": false,
+      "error": "HTTP Error 403: Blocked"
+    },
+    {
+      "url": "https://www.reddit.com/r/PokemonTCGDeals/comments.json?limit=100",
+      "ok": false,
+      "error": "HTTP Error 403: Blocked"
+    },
+    {
+      "url": "https://pokeinsider.com/pokemon-restock-tracker/",
+      "ok": true,
+      "count": 352
+    },
+    {
+      "url": "https://rincontcg.app/drops",
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://restockd.app/pokemon-news",
+      "ok": true,
+      "count": 435
+    },
+    {
+      "url": "https://unripped.app/drops",
+      "ok": true,
+      "count": 6
+    }
+  ]
+}
