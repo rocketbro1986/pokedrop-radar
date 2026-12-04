@@ -1,0 +1,24 @@
+name: Scan drops
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/5 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: scan
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scan.py
+      - run: |
+          git config user.name 'pokedrop-bot'
+          git config user.email 'pokedrop-bot@users.noreply.github.com'
+          git add drops.json
+          git diff --cached --quiet || (git commit -m 'Update discovery feed' && git push)
