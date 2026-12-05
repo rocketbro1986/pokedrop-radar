@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:34:58.641473+00:00",
+  "updated": "2026-12-05T03:00:09.326734+00:00",
   "items": [],
   "pending": [
     {
@@ -7,65 +7,73 @@
       "store": "Best Buy",
       "url": "https://www.bestbuy.com/product/pokemon-trading-card-game-30th-celebration-tin-1-tin-per-order-styles-may-vary/JJG2TL3Y7Y",
       "source": "https://pokeinsider.com/pokemon-restock-tracker/",
-      "first_seen": "2026-12-04T21:34:43.474324+00:00"
+      "first_seen": "2026-12-04T21:34:43.474324+00:00",
+      "verification_error": "The read operation timed out",
+      "last_attempt": "2026-12-05T03:00:09.325772+00:00"
     },
     {
       "id": "Costco:2007501",
       "store": "Costco",
       "url": "https://www.costco.com/.product.2007501.html",
       "source": "https://restockd.app/pokemon-news",
-      "first_seen": "2026-12-04T21:34:43.528589+00:00"
+      "first_seen": "2026-12-04T21:34:43.528589+00:00",
+      "verification_error": "HTTP Error 429: Unknown Error",
+      "last_attempt": "2026-12-05T02:59:54.485103+00:00"
     },
     {
       "id": "Costco:4201063569",
       "store": "Costco",
       "url": "https://www.costco.com/p/-/4201063569",
       "source": "https://restockd.app/pokemon-news",
-      "first_seen": "2026-12-04T21:34:43.528616+00:00"
+      "first_seen": "2026-12-04T21:34:43.528616+00:00",
+      "verification_error": "HTTP Error 429: Unknown Error",
+      "last_attempt": "2026-12-05T02:59:54.466022+00:00"
     },
     {
       "id": "Costco:2007497",
       "store": "Costco",
       "url": "https://www.costco.com/.product.2007497.html",
       "source": "https://restockd.app/pokemon-news",
-      "first_seen": "2026-12-04T21:34:43.528723+00:00"
+      "first_seen": "2026-12-04T21:34:43.528723+00:00",
+      "verification_error": "HTTP Error 429: Unknown Error",
+      "last_attempt": "2026-12-05T02:59:54.541181+00:00"
     }
   ],
   "sources": [
     {
       "url": "https://www.reddit.com/r/PKMNTCGDeals/new.json?limit=50",
       "ok": false,
-      "error": "HTTP Error 403: Blocked"
+      "error": "Paused pending approved access"
     },
     {
       "url": "https://www.reddit.com/r/PKMNTCGDeals/comments.json?limit=100",
       "ok": false,
-      "error": "HTTP Error 403: Blocked"
+      "error": "Paused pending approved access"
     },
     {
       "url": "https://www.reddit.com/r/PokemonTCGDeals/new.json?limit=50",
       "ok": false,
-      "error": "HTTP Error 403: Blocked"
+      "error": "Paused pending approved access"
     },
     {
       "url": "https://www.reddit.com/r/PokemonTCGDeals/comments.json?limit=100",
       "ok": false,
-      "error": "HTTP Error 403: Blocked"
-    },
-    {
-      "url": "https://pokeinsider.com/pokemon-restock-tracker/",
-      "ok": true,
-      "count": 352
+      "error": "Paused pending approved access"
     },
     {
       "url": "https://rincontcg.app/drops",
       "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "error": "Paused pending approved access"
+    },
+    {
+      "url": "https://pokeinsider.com/pokemon-restock-tracker/",
+      "ok": true,
+      "count": 353
     },
     {
       "url": "https://restockd.app/pokemon-news",
       "ok": true,
-      "count": 435
+      "count": 440
     },
     {
       "url": "https://unripped.app/drops",
