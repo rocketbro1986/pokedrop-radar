@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T04:31:48.862063+00:00",
+  "updated": "2026-12-07T16:04:09.624726+00:00",
   "items": [],
   "pending": [
     {
@@ -9,7 +9,7 @@
       "source": "https://pokeinsider.com/pokemon-restock-tracker/",
       "first_seen": "2026-12-04T21:34:43.474324+00:00",
       "verification_error": "The read operation timed out",
-      "last_attempt": "2026-12-06T08:49:24.625780+00:00"
+      "last_attempt": "2026-12-07T16:04:09.623024+00:00"
     },
     {
       "id": "Costco:2007501",
@@ -18,7 +18,7 @@
       "source": "https://restockd.app/pokemon-news",
       "first_seen": "2026-12-04T21:34:43.528589+00:00",
       "verification_error": "HTTP Error 404: Error",
-      "last_attempt": "2026-12-06T08:49:09.588557+00:00"
+      "last_attempt": "2026-12-07T16:03:54.532310+00:00"
     },
     {
       "id": "Costco:4201063569",
@@ -27,7 +27,7 @@
       "source": "https://restockd.app/pokemon-news",
       "first_seen": "2026-12-04T21:34:43.528616+00:00",
       "verification_error": "HTTP Error 404: Error",
-      "last_attempt": "2026-12-06T08:49:09.585305+00:00"
+      "last_attempt": "2026-12-07T16:03:54.534080+00:00"
     },
     {
       "id": "Costco:2007497",
@@ -36,7 +36,7 @@
       "source": "https://restockd.app/pokemon-news",
       "first_seen": "2026-12-04T21:34:43.528723+00:00",
       "verification_error": "HTTP Error 429: Unknown Error",
-      "last_attempt": "2026-12-06T08:49:09.774601+00:00"
+      "last_attempt": "2026-12-07T16:03:54.747852+00:00"
     }
   ],
   "sources": [
@@ -68,7 +68,7 @@
     {
       "url": "https://pokeinsider.com/pokemon-restock-tracker/",
       "ok": true,
-      "count": 362
+      "count": 358
     },
     {
       "url": "https://restockd.app/pokemon-news",
