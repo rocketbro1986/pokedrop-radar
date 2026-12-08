@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-08T04:57:00.352079+00:00",
-  "items": [],
+  "updated": "2026-12-08T16:13:02.368735+00:00",
+  "items": [
+    {
+      "id": "Target:1014811380",
+      "store": "Target",
+      "url": "https://www.target.com/p/pokemon-30th-celebration-ultra-premium-collection-day/-/A-1014811380",
+      "source": "https://pokeinsider.com/pokemon-restock-tracker/",
+      "first_seen": "2026-12-08T16:12:47.043936+00:00",
+      "title": "Pokemon 30th Celebration Ultra Premium Collection | Day : Target",
+      "status": "Verified product URL",
+      "verified_at": "2026-12-08T16:12:47.706936+00:00"
+    }
+  ],
   "pending": [
     {
       "id": "Best Buy:JJG2TL3Y7Y",
@@ -9,7 +20,7 @@
       "source": "https://pokeinsider.com/pokemon-restock-tracker/",
       "first_seen": "2026-12-04T21:34:43.474324+00:00",
       "verification_error": "The read operation timed out",
-      "last_attempt": "2026-12-07T16:04:09.623024+00:00"
+      "last_attempt": "2026-12-08T16:13:02.344722+00:00"
     },
     {
       "id": "Costco:2007501",
@@ -18,7 +29,7 @@
       "source": "https://restockd.app/pokemon-news",
       "first_seen": "2026-12-04T21:34:43.528589+00:00",
       "verification_error": "HTTP Error 404: Error",
-      "last_attempt": "2026-12-07T16:03:54.532310+00:00"
+      "last_attempt": "2026-12-08T16:12:47.245932+00:00"
     },
     {
       "id": "Costco:4201063569",
@@ -27,7 +38,7 @@
       "source": "https://restockd.app/pokemon-news",
       "first_seen": "2026-12-04T21:34:43.528616+00:00",
       "verification_error": "HTTP Error 404: Error",
-      "last_attempt": "2026-12-07T16:03:54.534080+00:00"
+      "last_attempt": "2026-12-08T16:12:47.245141+00:00"
     },
     {
       "id": "Costco:2007497",
@@ -36,7 +47,16 @@
       "source": "https://restockd.app/pokemon-news",
       "first_seen": "2026-12-04T21:34:43.528723+00:00",
       "verification_error": "HTTP Error 429: Unknown Error",
-      "last_attempt": "2026-12-07T16:03:54.747852+00:00"
+      "last_attempt": "2026-12-08T16:12:47.391473+00:00"
+    },
+    {
+      "id": "Best Buy:JJG2TLCW3L",
+      "store": "Best Buy",
+      "url": "https://www.bestbuy.com/product/pokemon-trading-card-game-scarlet-violet-prismatic-evolutions-elite-trainer-box/JJG2TLCW3L",
+      "source": "https://pokeinsider.com/pokemon-restock-tracker/",
+      "first_seen": "2026-12-08T16:12:47.044040+00:00",
+      "verification_error": "The read operation timed out",
+      "last_attempt": "2026-12-08T16:13:02.368103+00:00"
     }
   ],
   "sources": [
@@ -68,12 +88,12 @@
     {
       "url": "https://pokeinsider.com/pokemon-restock-tracker/",
       "ok": true,
-      "count": 348
+      "count": 357
     },
     {
       "url": "https://restockd.app/pokemon-news",
       "ok": true,
-      "count": 436
+      "count": 439
     },
     {
       "url": "https://unripped.app/drops",
