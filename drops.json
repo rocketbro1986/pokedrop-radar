@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T18:45:25.464464+00:00",
+  "updated": "2026-12-13T07:45:31.215399+00:00",
   "items": [
     {
       "id": "Target:1014811380",
@@ -83,7 +83,7 @@
       "source": "https://pokeinsider.com/pokemon-restock-tracker/",
       "first_seen": "2026-12-12T03:27:27.922733+00:00",
       "verification_error": "The read operation timed out",
-      "last_attempt": "2026-12-12T03:27:43.093305+00:00"
+      "last_attempt": "2026-12-13T07:45:31.214814+00:00"
     }
   ],
   "sources": [
