@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T07:59:54.113713+00:00",
+  "updated": "2026-12-16T03:35:24.525014+00:00",
   "items": [
     {
       "id": "Target:1014811380",
@@ -83,7 +83,7 @@
       "source": "https://pokeinsider.com/pokemon-restock-tracker/",
       "first_seen": "2026-12-12T03:27:27.922733+00:00",
       "verification_error": "The read operation timed out",
-      "last_attempt": "2026-12-14T10:44:47.068407+00:00"
+      "last_attempt": "2026-12-16T03:35:24.524510+00:00"
     }
   ],
   "sources": [
@@ -115,12 +115,12 @@
     {
       "url": "https://pokeinsider.com/pokemon-restock-tracker/",
       "ok": true,
-      "count": 357
+      "count": 373
     },
     {
       "url": "https://restockd.app/pokemon-news",
       "ok": true,
-      "count": 672
+      "count": 636
     },
     {
       "url": "https://unripped.app/drops",
