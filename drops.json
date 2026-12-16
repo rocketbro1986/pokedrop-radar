@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T14:49:29.334808+00:00",
+  "updated": "2026-12-16T22:24:59.072495+00:00",
   "items": [
     {
       "id": "Target:1014811380",
@@ -84,6 +84,15 @@
       "first_seen": "2026-12-12T03:27:27.922733+00:00",
       "verification_error": "The read operation timed out",
       "last_attempt": "2026-12-16T03:35:24.524510+00:00"
+    },
+    {
+      "id": "Costco:4201057705",
+      "store": "Costco",
+      "url": "https://www.costco.com/.product.4201057705.html",
+      "source": "https://restockd.app/pokemon-news",
+      "first_seen": "2026-12-16T22:24:58.841620+00:00",
+      "verification_error": "HTTP Error 429: Unknown Error",
+      "last_attempt": "2026-12-16T22:24:59.071914+00:00"
     }
   ],
   "sources": [
@@ -120,7 +129,7 @@
     {
       "url": "https://restockd.app/pokemon-news",
       "ok": true,
-      "count": 622
+      "count": 626
     },
     {
       "url": "https://unripped.app/drops",
