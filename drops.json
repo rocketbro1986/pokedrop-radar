@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:52:13.031763+00:00",
+  "updated": "2026-12-17T23:11:10.561883+00:00",
   "items": [
     {
       "id": "Target:1014811380",
@@ -91,8 +91,8 @@
       "url": "https://www.costco.com/.product.4201057705.html",
       "source": "https://restockd.app/pokemon-news",
       "first_seen": "2026-12-16T22:24:58.841620+00:00",
-      "verification_error": "HTTP Error 429: Unknown Error",
-      "last_attempt": "2026-12-16T22:24:59.071914+00:00"
+      "verification_error": "HTTP Error 404: Error",
+      "last_attempt": "2026-12-17T23:11:10.561436+00:00"
     }
   ],
   "sources": [
