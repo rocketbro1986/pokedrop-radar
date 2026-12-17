@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T22:24:59.072495+00:00",
+  "updated": "2026-12-17T02:37:47.666095+00:00",
   "items": [
     {
       "id": "Target:1014811380",
@@ -129,7 +129,7 @@
     {
       "url": "https://restockd.app/pokemon-news",
       "ok": true,
-      "count": 626
+      "count": 570
     },
     {
       "url": "https://unripped.app/drops",
