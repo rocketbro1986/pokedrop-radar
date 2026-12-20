@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T23:28:37.988692+00:00",
+  "updated": "2026-12-20T02:10:19.507936+00:00",
   "items": [
     {
       "id": "Target:1014811380",
@@ -92,7 +92,7 @@
       "source": "https://restockd.app/pokemon-news",
       "first_seen": "2026-12-16T22:24:58.841620+00:00",
       "verification_error": "HTTP Error 404: Error",
-      "last_attempt": "2026-12-19T02:01:25.049525+00:00"
+      "last_attempt": "2026-12-20T02:10:19.507012+00:00"
     }
   ],
   "sources": [
