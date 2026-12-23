@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:28:14.169045+00:00",
+  "updated": "2026-12-23T02:45:00.271121+00:00",
   "items": [
     {
       "id": "Target:1014811380",
@@ -20,7 +20,7 @@
       "source": "https://pokeinsider.com/pokemon-restock-tracker/",
       "first_seen": "2026-12-04T21:34:43.474324+00:00",
       "verification_error": "The read operation timed out",
-      "last_attempt": "2026-12-21T22:53:08.924601+00:00"
+      "last_attempt": "2026-12-23T02:45:00.177237+00:00"
     },
     {
       "id": "Costco:2007501",
@@ -29,7 +29,7 @@
       "source": "https://restockd.app/pokemon-news",
       "first_seen": "2026-12-04T21:34:43.528589+00:00",
       "verification_error": "HTTP Error 404: Error",
-      "last_attempt": "2026-12-21T22:52:53.955870+00:00"
+      "last_attempt": "2026-12-23T02:44:45.247493+00:00"
     },
     {
       "id": "Costco:4201063569",
@@ -38,7 +38,7 @@
       "source": "https://restockd.app/pokemon-news",
       "first_seen": "2026-12-04T21:34:43.528616+00:00",
       "verification_error": "HTTP Error 404: Error",
-      "last_attempt": "2026-12-21T22:52:53.961222+00:00"
+      "last_attempt": "2026-12-23T02:44:45.225113+00:00"
     },
     {
       "id": "Costco:2007497",
@@ -47,7 +47,7 @@
       "source": "https://restockd.app/pokemon-news",
       "first_seen": "2026-12-04T21:34:43.528723+00:00",
       "verification_error": "HTTP Error 404: Error",
-      "last_attempt": "2026-12-21T22:52:53.952979+00:00"
+      "last_attempt": "2026-12-23T02:44:45.245343+00:00"
     },
     {
       "id": "Best Buy:JJG2TLCW3L",
@@ -56,7 +56,7 @@
       "source": "https://pokeinsider.com/pokemon-restock-tracker/",
       "first_seen": "2026-12-08T16:12:47.044040+00:00",
       "verification_error": "The read operation timed out",
-      "last_attempt": "2026-12-21T22:53:08.923672+00:00"
+      "last_attempt": "2026-12-23T02:45:00.189714+00:00"
     },
     {
       "id": "Costco:2007495",
@@ -65,7 +65,7 @@
       "source": "https://restockd.app/pokemon-news",
       "first_seen": "2026-12-09T01:51:12.491752+00:00",
       "verification_error": "HTTP Error 404: Error",
-      "last_attempt": "2026-12-21T22:52:53.990534+00:00"
+      "last_attempt": "2026-12-23T02:44:45.244533+00:00"
     },
     {
       "id": "Costco:4201042378",
@@ -74,7 +74,7 @@
       "source": "https://restockd.app/pokemon-news",
       "first_seen": "2026-12-10T04:40:09.789509+00:00",
       "verification_error": "HTTP Error 429: Unknown Error",
-      "last_attempt": "2026-12-21T22:52:54.132581+00:00"
+      "last_attempt": "2026-12-23T02:44:45.437185+00:00"
     },
     {
       "id": "Best Buy:JJG2TL8S5Q",
@@ -83,7 +83,7 @@
       "source": "https://pokeinsider.com/pokemon-restock-tracker/",
       "first_seen": "2026-12-12T03:27:27.922733+00:00",
       "verification_error": "The read operation timed out",
-      "last_attempt": "2026-12-21T22:53:09.007142+00:00"
+      "last_attempt": "2026-12-23T02:45:00.270483+00:00"
     },
     {
       "id": "Costco:4201057705",
