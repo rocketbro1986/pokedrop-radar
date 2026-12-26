@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-26T10:37:52.964849+00:00",
+  "updated": "2026-12-26T16:38:32.797482+00:00",
   "items": [
+    {
+      "id": "Target:1010892069",
+      "store": "Target",
+      "url": "https://www.target.com/p/pok-233-mon-trading-card-game-30th-celebration-tin-sylveon-or-greninja-styles-may-vary/-/A-1010892069",
+      "source": "https://pokeinsider.com/pokemon-restock-tracker/",
+      "first_seen": "2026-12-26T16:38:17.479251+00:00",
+      "title": "Pokemon Trading Card Game: 30th Celebration Tin (Sylveon or Greninja)- Styles May Vary : Target",
+      "status": "Verified product URL",
+      "verified_at": "2026-12-26T16:38:18.875942+00:00"
+    },
+    {
+      "id": "Target:1012470483",
+      "store": "Target",
+      "url": "https://www.target.com/p/pokemon-trading-card-game-30th-celebration-tin-4pk-sylveon-or-greninja-styles-may-vary/-/A-1012470483",
+      "source": "https://pokeinsider.com/pokemon-restock-tracker/",
+      "first_seen": "2026-12-26T16:38:17.479226+00:00",
+      "title": "Pokemon Trading Card Game: 30th Celebration Tin 4pk (Sylveon or Greninja) - Styles May Vary : Target",
+      "status": "Verified product URL",
+      "verified_at": "2026-12-26T16:38:18.117934+00:00"
+    },
     {
       "id": "Target:1014811380",
       "store": "Target",
@@ -20,7 +40,7 @@
       "source": "https://pokeinsider.com/pokemon-restock-tracker/",
       "first_seen": "2026-12-04T21:34:43.474324+00:00",
       "verification_error": "The read operation timed out",
-      "last_attempt": "2026-12-25T14:40:22.764273+00:00"
+      "last_attempt": "2026-12-26T16:38:32.671459+00:00"
     },
     {
       "id": "Costco:2007501",
@@ -29,7 +49,7 @@
       "source": "https://restockd.app/pokemon-news",
       "first_seen": "2026-12-04T21:34:43.528589+00:00",
       "verification_error": "HTTP Error 404: Error",
-      "last_attempt": "2026-12-25T14:40:07.626552+00:00"
+      "last_attempt": "2026-12-26T16:38:17.666828+00:00"
     },
     {
       "id": "Costco:4201063569",
@@ -38,7 +58,7 @@
       "source": "https://restockd.app/pokemon-news",
       "first_seen": "2026-12-04T21:34:43.528616+00:00",
       "verification_error": "HTTP Error 404: Error",
-      "last_attempt": "2026-12-25T14:40:07.627454+00:00"
+      "last_attempt": "2026-12-26T16:38:17.666013+00:00"
     },
     {
       "id": "Costco:2007497",
@@ -47,7 +67,7 @@
       "source": "https://restockd.app/pokemon-news",
       "first_seen": "2026-12-04T21:34:43.528723+00:00",
       "verification_error": "HTTP Error 404: Error",
-      "last_attempt": "2026-12-25T14:40:07.627066+00:00"
+      "last_attempt": "2026-12-26T16:38:17.665638+00:00"
     },
     {
       "id": "Best Buy:JJG2TLCW3L",
@@ -56,7 +76,7 @@
       "source": "https://pokeinsider.com/pokemon-restock-tracker/",
       "first_seen": "2026-12-08T16:12:47.044040+00:00",
       "verification_error": "The read operation timed out",
-      "last_attempt": "2026-12-25T14:40:22.781520+00:00"
+      "last_attempt": "2026-12-26T16:38:32.680872+00:00"
     },
     {
       "id": "Costco:2007495",
@@ -65,7 +85,7 @@
       "source": "https://restockd.app/pokemon-news",
       "first_seen": "2026-12-09T01:51:12.491752+00:00",
       "verification_error": "HTTP Error 404: Error",
-      "last_attempt": "2026-12-25T14:40:07.640426+00:00"
+      "last_attempt": "2026-12-26T16:38:17.676918+00:00"
     },
     {
       "id": "Costco:4201042378",
@@ -74,7 +94,7 @@
       "source": "https://restockd.app/pokemon-news",
       "first_seen": "2026-12-10T04:40:09.789509+00:00",
       "verification_error": "HTTP Error 429: Unknown Error",
-      "last_attempt": "2026-12-25T14:40:07.744093+00:00"
+      "last_attempt": "2026-12-26T16:38:17.785412+00:00"
     },
     {
       "id": "Best Buy:JJG2TL8S5Q",
@@ -83,7 +103,7 @@
       "source": "https://pokeinsider.com/pokemon-restock-tracker/",
       "first_seen": "2026-12-12T03:27:27.922733+00:00",
       "verification_error": "The read operation timed out",
-      "last_attempt": "2026-12-25T14:40:22.764027+00:00"
+      "last_attempt": "2026-12-26T16:38:32.796861+00:00"
     },
     {
       "id": "Costco:4201057705",
@@ -124,7 +144,7 @@
     {
       "url": "https://pokeinsider.com/pokemon-restock-tracker/",
       "ok": true,
-      "count": 235
+      "count": 248
     },
     {
       "url": "https://restockd.app/pokemon-news",
