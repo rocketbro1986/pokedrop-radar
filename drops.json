@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T01:45:46.064562+00:00",
+  "updated": "2026-12-29T08:50:58.385226+00:00",
   "items": [
     {
       "id": "Target:1010892069",
@@ -112,7 +112,7 @@
       "source": "https://restockd.app/pokemon-news",
       "first_seen": "2026-12-16T22:24:58.841620+00:00",
       "verification_error": "HTTP Error 404: Error",
-      "last_attempt": "2026-12-28T07:28:53.412482+00:00"
+      "last_attempt": "2026-12-29T08:50:58.384782+00:00"
     },
     {
       "id": "Best Buy:JJG2TL8657",
@@ -153,12 +153,12 @@
     {
       "url": "https://pokeinsider.com/pokemon-restock-tracker/",
       "ok": true,
-      "count": 266
+      "count": 272
     },
     {
       "url": "https://restockd.app/pokemon-news",
       "ok": true,
-      "count": 542
+      "count": 550
     },
     {
       "url": "https://unripped.app/drops",
