@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T02:54:54.407350+00:00",
+  "updated": "2026-12-30T10:07:15.031846+00:00",
   "items": [
     {
       "id": "Target:1010892069",
@@ -112,7 +112,7 @@
       "source": "https://restockd.app/pokemon-news",
       "first_seen": "2026-12-16T22:24:58.841620+00:00",
       "verification_error": "HTTP Error 404: Error",
-      "last_attempt": "2026-12-29T08:50:58.384782+00:00"
+      "last_attempt": "2026-12-30T10:07:15.031399+00:00"
     },
     {
       "id": "Best Buy:JJG2TL8657",
