@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T04:57:32.951927+00:00",
+  "updated": "2027-01-01T13:24:47.461321+00:00",
   "items": [
     {
       "id": "Target:1010892069",
@@ -112,7 +112,7 @@
       "source": "https://restockd.app/pokemon-news",
       "first_seen": "2026-12-16T22:24:58.841620+00:00",
       "verification_error": "HTTP Error 404: Error",
-      "last_attempt": "2026-12-31T11:18:55.520623+00:00"
+      "last_attempt": "2027-01-01T13:24:47.460828+00:00"
     },
     {
       "id": "Best Buy:JJG2TL8657",
@@ -167,7 +167,7 @@
     {
       "url": "https://restockd.app/pokemon-news",
       "ok": true,
-      "count": 568
+      "count": 556
     },
     {
       "url": "https://unripped.app/drops",
